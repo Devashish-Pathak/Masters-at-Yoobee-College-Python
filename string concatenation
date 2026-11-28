@@ -1,0 +1,15 @@
+strings = ["hello", "world", "python"]
+print("".join(strings))
+print(",".join(strings))
+print(" ".join(strings))
+print("\n".join(strings))
+print("-".join(strings))
+
+strings.append("developer")
+print(strings)
+
+strings.count(strings)
+print(strings)
+
+
+
