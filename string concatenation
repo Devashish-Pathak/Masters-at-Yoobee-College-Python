@@ -1,3 +1,4 @@
+"""
 strings = ["hello", "world", "python"]
 print("".join(strings))
 print(",".join(strings))
@@ -7,9 +8,39 @@ print("-".join(strings))
 
 strings.append("developer")
 print(strings)
-
-strings.count(strings)
-print(strings)
+"""
 
 
+L = [1, 2, 2, 3]
+L2 = [4, 5]
 
+print("Original list:", L)
+print("Second list:", L2)
+
+L.append(4)
+print("After append:", L)
+
+last_item = L.pop()
+print("Popped item:", last_item)
+print("After pop:", L)
+
+index = L.index(2)
+print("Index of 2:", index)
+
+count = L.count(2)
+print("Count of 2:", count)
+
+L.extend(L2)
+print("After extend:", L)
+
+combined_list = L + L2
+print("Combined list:", combined_list)
+
+L.insert(1, 2)
+print("After insert:", L)
+
+L.remove(2)
+print("After remove:", L)
+
+L.pop(2)
+print("After pop at index 2:", L)
