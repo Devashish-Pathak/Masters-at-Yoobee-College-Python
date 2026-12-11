@@ -1,5 +1,5 @@
 import sqlite3
-conn=sqlite3.connect("examplae.db")
+conn=sqlite3.connect("example.db")
 cursor=conn.cursor()
 cursor.execute("""
 CREATE TABLE if NOT EXISTS users (
@@ -50,3 +50,5 @@ result=cursor.fetchall()
 sql="SELECT * FROM users ORDER BY name ASC"
 cursor.execute(sql)
 result=cursor.fetchall()
+    
+

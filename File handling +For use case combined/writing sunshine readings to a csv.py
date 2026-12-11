@@ -1,11 +1,11 @@
-# Read the original sunshine data file
+# reading the original sunshine data file
 with open("sunshine_output.csv", "r", encoding="utf-8") as file:
     lines = file.readlines()
 
 # Define the starting row of the data
 first_row = 1
 
-# Write the extracted data into a new CSV file
+# writing the extracted data into a new CSV file
 with open("sunshine_output1.csv", "w", encoding="utf-8") as output:
     output.write("month,day,sunshine_hours\n")
 

@@ -16,7 +16,7 @@ cursor.execute("""
 conn.commit()
 
 
-# Function to add a student
+# adding a student
 def add_student():
     name = input("Enter student name: ")
     address = input("Enter address: ")
@@ -32,7 +32,7 @@ def add_student():
     print("Student ID:", cursor.lastrowid)
 
 
-# Function to search for a student
+# searching for a student
 def search_student():
     student_id = int(input("Enter student ID: "))
 
@@ -52,7 +52,7 @@ def search_student():
         print("Student not found.")
 
 
-# Function to update a student
+# updating a student
 def update_student():
     student_id = int(input("Enter student ID: "))
     name = input("Enter new name: ")
@@ -72,7 +72,7 @@ def update_student():
         print("Student not found.")
 
 
-# Function to delete a student
+# deleting a student from db
 def delete_student():
     student_id = int(input("Enter student ID: "))
 
@@ -89,7 +89,7 @@ def delete_student():
         print("Student not found.")
 
 
-# Interactive menu
+#  menu creationn
 while True:
     print("\n===== Student Management System =====")
     print("1. Add Student")
@@ -120,6 +120,6 @@ while True:
         print("Invalid choice. Please try again.")
 
 
-# Close the database connection
+# closing the database connection
 cursor.close()
 conn.close()
